@@ -454,6 +454,10 @@ We've never been closer to ending dog experimentation in the U.S. That's why ani
           href="https://www.wmtv15news.com/2026/11/04/prosecutors-move-dismiss-2-felony-charges-ridglan-farms-case/"
           iFramelyUrl="https://cdn.iframe.ly/Z7teVkyl?card=small"
         />
+        <Article
+          href="https://ibmadison.com/state-dismisses-two-felony-counts-against-defendants-in-ridglan-farms-case/"
+          iFramelyUrl="https://cdn.iframe.ly/uAHKKVVO?card=small"
+        />
       </Press>
     </>
   );
