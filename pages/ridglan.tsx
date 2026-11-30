@@ -450,6 +450,10 @@ We've never been closer to ending dog experimentation in the U.S. That's why ani
           href="https://www.wkow.com/news/activists-aim-for-100-000-signatures-to-recall-dane-county-da-over-ridglan-farms-case/article_cf37b9f8-6e90-44c7-aceb-a3827b386fdc.html"
           iFramelyUrl="https://cdn.iframe.ly/P02cGEDz?card=small"
         />
+        <Article
+          href="https://www.wmtv15news.com/2026/11/04/prosecutors-move-dismiss-2-felony-charges-ridglan-farms-case/"
+          iFramelyUrl="https://cdn.iframe.ly/Z7teVkyl?card=small"
+        />
       </Press>
     </>
   );
