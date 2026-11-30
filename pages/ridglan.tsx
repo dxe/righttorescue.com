@@ -458,6 +458,10 @@ We've never been closer to ending dog experimentation in the U.S. That's why ani
           href="https://ibmadison.com/state-dismisses-two-felony-counts-against-defendants-in-ridglan-farms-case/"
           iFramelyUrl="https://cdn.iframe.ly/uAHKKVVO?card=small"
         />
+        <Article
+          href="https://www.channel3000.com/news/judge-will-not-let-activists-argue-break-in-at-ridglan-farms-was-legally-justified-rescue/article_e058a3ee-b441-4526-bd3e-8355762e46ec.html"
+          iFramelyUrl="https://cdn.iframe.ly/JiirLjlq?card=small"
+        />
       </Press>
     </>
   );
