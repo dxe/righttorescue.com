@@ -6,6 +6,10 @@ import type { ThermometerOptions } from "donation-thermometer";
 import { DonationThermometer } from "./DonationThermometer";
 
 type DonationConfig = {
+  /**
+   * A line under the Donate button for limited-time info such as a match
+   * ("All donations doubled until …") or a deadline. null to hide it.
+   */
   donationSubtext: string | null;
   /**
    * Donation thermometer settings, or null to hide it:
@@ -20,7 +24,7 @@ type DonationConfig = {
 };
 
 const config: DonationConfig = {
-  donationSubtext: null,
+  donationSubtext: "All donations doubled until January 1st.",
   donationThermometer: {
     startDate: "2026-12-01",
     goal: 40_000,
