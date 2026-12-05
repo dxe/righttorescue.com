@@ -56,6 +56,9 @@ importers:
       date-fns:
         specifier: ^2.28.0
         version: 2.30.0
+      donation-thermometer:
+        specifier: github:dxe/donation-thermometer#ceac184206debe4c5ea1c958fd439a14be2657c4
+        version: https://codeload.github.com/dxe/donation-thermometer/tar.gz/ceac184206debe4c5ea1c958fd439a14be2657c4(react@18.2.0)
       ky:
         specifier: ^1.2.2
         version: 1.10.0
@@ -1676,6 +1679,12 @@ packages:
 
   dom-helpers@5.2.1:
     resolution: {integrity: sha512-nRCa7CK3VTrM2NmGkIy4cbK7IZlgBE/PYMn55rrXefr5xXDP0LdtfPnblFDoVdcAfslJ7or6iqAUnx0CCGIWQA==}
+
+  donation-thermometer@https://codeload.github.com/dxe/donation-thermometer/tar.gz/ceac184206debe4c5ea1c958fd439a14be2657c4:
+    resolution: {tarball: https://codeload.github.com/dxe/donation-thermometer/tar.gz/ceac184206debe4c5ea1c958fd439a14be2657c4}
+    version: 0.0.1
+    peerDependencies:
+      react: '>=18'
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -4782,6 +4791,10 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.4
       csstype: 3.1.3
+
+  donation-thermometer@https://codeload.github.com/dxe/donation-thermometer/tar.gz/ceac184206debe4c5ea1c958fd439a14be2657c4(react@18.2.0):
+    dependencies:
+      react: 18.2.0
 
   dunder-proto@1.0.1:
     dependencies:

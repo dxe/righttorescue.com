@@ -2,25 +2,32 @@ import Script from "next/script";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faHeart } from "@fortawesome/free-solid-svg-icons";
 import { Button } from "react-bootstrap";
+import type { ThermometerOptions } from "donation-thermometer";
+import { DonationThermometer } from "./DonationThermometer";
 
 type DonationConfig = {
   donationSubtext: string | null;
-  donationThermometer: {
-    // Campaign start date in yyyy-mm-dd format. Donations received on or after this date
-    // will be counted toward the goal.
-    startDate: string;
-    // How much money the campaign wants to raise, in dollars.
-    goal: number;
-    // How much money to subtract from the current amount. Useful for subtracting donations
-    // received externally from the campaign on or after the start date.
-    offset: number;
-  } | null;
+  /**
+   * Donation thermometer settings, or null to hide it:
+   * - startDate: count donations from this day on (YYYY-MM-DD)
+   * - goal: dollars; 0 = automatic
+   * - offset: dollars subtracted from the total (e.g. donations received
+   *   outside this campaign on or after the start date)
+   * - formId: only count one Funraise form; omit for all
+   * - refreshMs: how often to re-fetch while the page is open
+   */
+  donationThermometer: ThermometerOptions | null;
 };
 
 const config: DonationConfig = {
   donationSubtext: null,
-  donationThermometer: null,
-}
+  donationThermometer: {
+    startDate: "2026-12-01",
+    goal: 40_000,
+    offset: 15_500,
+    refreshMs: 60_000,
+  },
+};
 
 export const Support = () => {
   return (
@@ -79,20 +86,7 @@ export const Support = () => {
               ) : null}
               {config.donationThermometer != null ? (
                 <div style={{ marginTop: "50px" }}>
-                  <link
-                    href="https://s3.dxe.io/donation-thermometer/index.css"
-                    rel="stylesheet"
-                  />
-                  <div
-                    className="dxe-donation-thermometer"
-                    data-start-date={config.donationThermometer.startDate}
-                    data-goal={config.donationThermometer.goal}
-                    data-offset={config.donationThermometer.offset}
-                  ></div>
-                  <Script
-                    src="https://s3.dxe.io/donation-thermometer/index.js"
-                    defer
-                  ></Script>
+                  <DonationThermometer config={config.donationThermometer} />
                 </div>
               ) : null}
             </div>
