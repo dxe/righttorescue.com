@@ -31,6 +31,7 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
     "date-fns": "^2.28.0",
+    "donation-thermometer": "github:dxe/donation-thermometer#ceac184206debe4c5ea1c958fd439a14be2657c4",
     "ky": "^1.2.2",
     "lucide-react": "^0.358.0",
     "next": "14.2.32",
