@@ -28,7 +28,7 @@ const config: DonationConfig = {
   donationThermometer: {
     startDate: "2026-12-01",
     goal: 40_000,
-    offset: 0,
+    offset: 10_075,
     refreshMs: 60_000,
   },
 };
