@@ -466,6 +466,10 @@ We've never been closer to ending dog experimentation in the U.S. That's why ani
           href="https://www.yahoo.com/news/videos/ridglan-farms-beagles-milwaukee-lawyer-034546917.html?guccounter=1"
           iFramelyUrl="https://cdn.iframe.ly/zVI3z2lK?card=small"
         />
+         <Article
+          href="https://www.fox6now.com/news/uw-madison-dog-cat-experiment-oversight.amp"
+          iFramelyUrl="https://cdn.iframe.ly/bdk9ZTpM?card=small"
+        />
       </Press>
     </>
   );
