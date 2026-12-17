@@ -19,7 +19,7 @@ const RidglanFarms: NextPage = () => {
         ctaText2="Register to Attend the Trial"
         ctaLink2="https://docs.google.com/forms/d/e/1FAIpQLSfm19PxypuxtjxxrYF7kyuW00UR224rrynDVl7DFwksfUz71A/viewform"
       >
-       Notorious beagle abuser Ridglan Farms has finally shut down! But 51 compassionate people are still facing felony charges for rescuing beagles from Ridglan's abuse. The first four rescuers go on trial Jan. 25th, 2027. And the fight continues to shut down the last major breeder of dogs for research in the US: Marshall BioResources (MBR).
+       Notorious beagle abuser Ridglan Farms has finally shut down! But 51 compassionate people are still facing felony charges for rescuing beagles from Ridglan's abuse. The first four rescuers go on trial Jan. 25th, 2027 in Madison, WI. And the fight continues to shut down the last major breeder of dogs for research in the US: Marshall BioResources (MBR).
       </Header>
       <Details image="ridglan.jpg">
         Ridglan Farms was the second largest breeder of beagles for
