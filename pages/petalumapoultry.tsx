@@ -96,7 +96,11 @@ const Reichardt: NextPage = () => {
       </Details>
       <Details image="legal team.jpeg">
         <p>
-       Zoe was represented by Chris Carraway, Staff Attorney at the Animal Activist Legal Defense Project, and attorney Kevin Little. She is appealing her conviction, including several of the court’s rulings, such as its refusal to allow her to present a necessity defense and severe restrictions on what animal cruelty evidence the jury was allowed to see.  
+       Zoe was represented by Chris Carraway, Staff Attorney at the Animal Activist Legal Defense Project (AALDP), and attorney Kevin Little. She is appealing her conviction, including several of the court’s rulings, such as its refusal to allow her to present a necessity defense and severe restrictions on what animal cruelty evidence the jury was allowed to see. AALDP filed an extensive{" "}
+        <a href="https://drive.google.com/file/d/1IiZusw_mKj_3wWr573OuPM8q4ZMbsa5z/view" target="_blank">
+          appellate brief
+        </a>{" "}
+          with the California Court of Appeals on December 16, 2026.
         </p> 
       </Details>
       <div id="letter">
