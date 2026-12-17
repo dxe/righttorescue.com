@@ -103,10 +103,6 @@ const Reichardt: NextPage = () => {
           with the California Court of Appeals on December 16, 2026.
         </p> 
       </Details>
-      <div id="letter">
-        <Letter />
-      </div>
-
       <div className="bg-light pt-5"> {/* Add white padding on top */}
         <Defendants>
           <Bio name="Zoe Rosenberg" image="Zoe-and-Glenn.jpeg">
