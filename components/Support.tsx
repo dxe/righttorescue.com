@@ -24,10 +24,10 @@ type DonationConfig = {
 };
 
 const config: DonationConfig = {
-  donationSubtext: "All donations doubled until January 1st.",
+  donationSubtext: null,
   donationThermometer: {
     startDate: "2026-12-01",
-    goal: 40_000,
+    goal: 75_000,
     offset: 10_075,
     refreshMs: 60_000,
   },
